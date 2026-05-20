@@ -1,0 +1,17 @@
+/* Customer-service mode: the frontend should behave like one fixed support chat, not a multi-session ChatGPT UI. */
+/* Hide the whole built frontend sidebar: visitors should enter the default AI service session directly. */
+aside,
+.n-layout-sider {
+	display: none !important;
+}
+
+/* Remove the sidebar reserved offset on desktop. */
+.pl-\[260px\] {
+	padding-left: 0 !important;
+}
+
+/* Hide the mobile menu button that opens the conversation list. */
+header button:first-child {
+	visibility: hidden !important;
+	pointer-events: none !important;
+}

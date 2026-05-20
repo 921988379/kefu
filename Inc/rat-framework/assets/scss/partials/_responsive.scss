@@ -1,0 +1,157 @@
+/**
+ * 12. Responsive
+ */
+@media only screen and (max-width:1200px){
+
+  .rat-metabox{
+
+    .rat-field{
+
+      .rat-title{
+        float: none;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      .rat-fieldset{
+        float: none;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width:782px){
+
+  .rat-header-inner{
+    text-align: center;
+
+    h1{
+      width: 100%;
+      margin-bottom: 10px;
+    }
+  }
+
+  .rat-form-result{
+    float: none;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .rat-search,
+  .rat-header-right,
+  .rat-header-left{
+    width: 100%;
+  }
+
+  .rat-search{
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .rat-footer{
+    text-align: center;
+  }
+
+  .rat-buttons{
+    float: none;
+  }
+
+  .rat-copyright{
+    float: none;
+    margin-top: 10px;
+  }
+
+  .rat-nav,
+  .rat-expand-all,
+  .rat-reset-section,
+  .rat-nav-background{
+    display: none !important;
+  }
+
+  .rat-nav-normal + .rat-content{
+    margin-left: 0;
+  }
+
+  .rat-section-title,
+  .rat-section{
+    display: block !important;
+  }
+
+  .rat-field{
+
+    .rat-title{
+      float: none;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    .rat-fieldset{
+      float: none;
+      width: 100%;
+    }
+  }
+
+  .rat-field-color{
+
+    .button.wp-picker-clear{
+      padding: 0 8px;
+      line-height: 2.14285714;
+      min-height: 32px;
+    }
+  }
+
+  .rat-profile-options,
+  .rat-taxonomy-edit-fields{
+
+    > .rat-field{
+
+      > .rat-title{
+        float: none;
+        width: 100%;
+        margin-bottom: 10px;
+      }
+
+      > .rat-fieldset{
+        float: none;
+        width: 100%;
+      }
+    }
+  }
+
+  .rat-nav-menu-options{
+
+    > .rat-fields{
+      margin-left: -10px;
+      margin-right: -10px;
+
+      > .rat-field{
+        padding: 10px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 782px) {
+
+  .rat-modal{
+
+    .rat-modal-inner{
+      width: 90%;
+    }
+  }
+}
+
+@media only screen and (max-height: 750px) {
+
+  .rat-modal{
+
+    .rat-modal-inner{
+      height: auto;
+    }
+
+    .rat-modal-content{
+      height: calc(100vh - 200px);
+    }
+  }
+}

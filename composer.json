@@ -1,0 +1,29 @@
+{
+    "name": "921988379/kefu",
+    "description": "即时智能聊天 for WordPress",
+    "type": "project",
+    "require": {
+        "haozi-team/chatgpt-php": "^2.0",
+        "yansongda/pay": "^2.0",
+        "chillerlan/php-qrcode": "^4.3",
+        "psr/log": "1.*"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "HaoZiTeam\\WPChatGPT\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "一点优化",
+            "homepage": "https://www.seoyh.net"
+        }
+    ],
+    "config": {
+        "optimize-autoloader": true,
+        "platform": {
+            "php": "7.4"
+        }
+    }
+}

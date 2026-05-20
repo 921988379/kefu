@@ -1,0 +1,114 @@
+/**
+ * 06. Taxonomy
+ */
+.rat-taxonomy{
+  max-width: 95%;
+
+  > .rat-field{
+    border-top: none !important;
+  }
+
+  > .rat-field-heading{
+    font-size: 1.1em;
+    padding: 20px !important;
+    border: 1px solid #ddd;
+  }
+
+  > .rat-field-subheading{
+    font-size: 12px;
+    padding: 15px !important;
+    border: 1px solid #ddd;
+  }
+
+  > .rat-field-submessage{
+
+    .rat-submessage{
+      padding: 15px;
+      border-left-width: 1px;
+      border-left-style: solid;
+      border-right-width: 1px;
+      border-right-style: solid;
+    }
+  }
+
+  > .rat-field-notice{
+    background-color: transparent;
+  }
+
+  .rat-section-title{
+    display: block;
+    padding: 15px ;
+    background-color: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+  }
+}
+
+.rat-taxonomy-add-fields{
+
+  > .rat-field{
+    padding: 8px 0;
+
+    > .rat-title{
+      float: none;
+      width: 100%;
+      padding: 2px 2px 4px 0;
+
+      h4{
+        font-size: 12px;
+        font-weight: normal;
+      }
+    }
+
+    > .rat-fieldset{
+      float: none;
+      width: 100%;
+
+      > .rat-help{
+        right: -5px;
+      }
+    }
+  }
+
+  + p.submit{
+    margin-top: 0;
+  }
+}
+
+.rat-taxonomy-edit-fields{
+
+  > .rat-field{
+    padding: 20px 0;
+
+    > .rat-title{
+      width: 200px;
+
+      h4{
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.3;
+        display: inline-block;
+        vertical-align: middle;
+      }
+    }
+
+    > .rat-fieldset{
+      width: calc(100% - 220px);
+
+      > .rat-help{
+        top: -5px;
+        right: -5px;
+      }
+    }
+  }
+
+  > .rat-field-submessage{
+    margin: 20px 0;
+  }
+
+  > .rat-field-subheading,
+  > .rat-field-heading{
+    margin: 20px 0;
+    border: 1px solid #ddd;
+  }
+}

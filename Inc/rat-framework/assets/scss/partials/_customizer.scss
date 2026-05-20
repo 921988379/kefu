@@ -1,0 +1,185 @@
+/**
+ * 05. Widget
+ */
+.control-section{
+
+  .rat-field{
+    padding: 0;
+
+    .rat-title{
+      float: none;
+      width: 100%;
+      margin-bottom: 6px;
+
+      h4{
+        display: block;
+        font-size: 13px;
+        line-height: 1;
+        font-weight: 600;
+        color: inherit;
+      }
+    }
+
+    .rat-fieldset{
+      float: none;
+      width: 100%;
+    }
+  }
+
+  .rat-help{
+    top: -5px;
+    right: -5px;
+  }
+
+  .rat-field-select select{
+    width: 100%;
+  }
+
+  .rat-field-heading{
+    color: inherit;
+    font-size: 14px;
+    line-height: 1em;
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 15px;
+  }
+
+  .rat-field-subheading{
+    color: inherit;
+    font-size: 11px;
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 10px 15px;
+  }
+
+  .rat-subtitle-text{
+    margin-top: 4px;
+    font-size: 12px;
+  }
+
+  .rat-field-submessage .rat-submessage{
+    margin-right: -15px;
+    margin-left: -15px;
+    padding: 15px;
+  }
+
+  .rat-fieldset{
+
+    .rat-field-submessage .rat-submessage,
+    .rat-field-heading,
+    .rat-field-subheading{
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+
+  .rat-field-date,
+  .rat-field-datetime{
+
+    label{
+      display: block;
+    }
+
+    .rat--to{
+      margin-top: 4px;
+      margin-left: 0;
+    }
+  }
+
+  .rat-field-sorter{
+
+    ul li{
+      padding: 5px;
+    }
+
+    .rat-modules{
+      float: none;
+      width: 100%;
+    }
+
+    .rat-modules:first-child{
+      padding-right: 0;
+      padding-bottom: 15px;
+    }
+  }
+
+  .rat-field-background{
+
+    .rat--background-attributes{
+      flex-direction: column;
+    }
+  }
+
+  .rat-field-spacing{
+    input{
+      width: 90px;
+    }
+  }
+
+  .rat-field-border{
+
+    .rat--input{
+      flex: 1 50%;
+    }
+
+    input,
+    select{
+      width: 100%;
+    }
+  }
+
+  .rat-field-spinner{
+    input{
+      width: 50px;
+    }
+  }
+
+  .rat-field-number{
+
+    .rat--wrap{
+      width: 100%;
+    }
+  }
+
+  .rat-field-backup{
+
+    .rat-export-data{
+      display: none;
+    }
+  }
+
+  .rat-field-fieldset{
+
+    .rat-fieldset-content{
+      border-color: #e5e5e5;
+    }
+  }
+
+  .rat-tabbed-content,
+  .rat-sortable-content,
+  .rat-repeater-content,
+  .rat-fieldset-content,
+  .rat-cloneable-content,
+  .rat-accordion-content{
+
+    > .rat-field{
+      padding: 10px;
+
+      .rat-title{
+        margin-bottom: 5px;
+      }
+
+      h4{
+        font-size: 12px;
+      }
+    }
+  }
+
+  .rat-depend-hidden.rat-depend-on{
+    display: none !important;
+  }
+
+  .rat-depend-visible.rat-depend-on{
+    border-top: 0 !important;
+  }
+}
